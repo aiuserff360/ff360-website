@@ -1,0 +1,212 @@
+title: GCC Intelligence Suite | Endorsed by FutureFactor360
+description: On-demand GCC intelligence, 15 solution accelerators and a unified leadership cockpit for planning, setting up and running a Global Capability Center.
+nav: gcc
+scripts: gcc.js
+---
+<div class="subnav">
+  <div class="wrap">
+    <a class="pname" href="#top"><i></i>GCC Intelligence Suite</a>
+    <ul>
+      <li><a href="#approach">Approach</a></li>
+      <li><a href="#accelerators">Accelerators</a></li>
+      <li><a href="#cockpit">GCC Cockpit</a></li>
+      <li><a href="#engine">Intelligence engine</a></li>
+      <li><a href="#advisory">Expert advisory</a></li>
+    </ul>
+    <div class="acts">
+      <a class="signin" href="login.html">Sign in</a>
+      <a class="btn btn-teal btn-sm" href="demo.html">Request a demo</a>
+    </div>
+  </div>
+</div>
+
+<section class="hero product" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="endorsed"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.500-3 8.300-7 10-4-1.700-7-5.500-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Endorsed by FutureFactor360</span>
+        <h1>World&#8209;class GCC intelligence. <span class="accent">Open to everyone.</span></h1>
+        <p class="sub">The GCC Intelligence Suite turns deep advisory expertise into on-demand intelligence, self-service decision tools and one command center for your Global Capability Center.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="demo.html">Request a demo <span class="arrow">→</span></a>
+          <a class="btn btn-ghost" href="#accelerators">Explore the accelerators</a>
+        </div>
+      </div>
+      <div class="browser">
+        <div class="browser-bar"><i></i><i></i><i></i><span>GCC Intelligence Suite · Cockpit</span></div>
+        {{> mini-cockpit}}
+      </div>
+    </div>
+    <div class="facts" style="grid-template-columns:repeat(3,1fr)">
+      <div><strong>15</strong><span>Solution accelerators</span></div>
+      <div><strong>1</strong><span>Unified leadership cockpit</span></div>
+      <div><strong>End to end</strong><span>Coverage of the GCC lifecycle</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section teal" id="approach">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">A different model for GCC advisory</span>
+      <h2>Expertise on demand. No consulting engagement required.</h2>
+      <p>Most GCC decisions are made once, with expensive point-in-time advice. The suite puts the same frameworks, benchmarks and judgement in your hands whenever you need them, with specialist advisors available when a decision calls for one.</p>
+    </div>
+    <div class="grid-3">
+      <article class="pillar reveal">
+        <span class="step">01 · Discover</span>
+        <h3>GCC intelligence</h3>
+        <p>Explore market trends, comparable GCCs, talent economics, locations and the wider ecosystem before you commit to a direction.</p>
+        <a class="link-arrow" href="#accelerators" data-filter-link="Market &amp; strategy">Explore market intelligence <span>→</span></a>
+      </article>
+      <article class="pillar reveal">
+        <span class="step">02 · Decide</span>
+        <h3>Solution accelerators</h3>
+        <p>Apply proven advisory frameworks, simulate the alternatives and produce decision-ready outputs you can take straight to the board.</p>
+        <a class="link-arrow" href="#accelerators" data-filter-link="All">View all 15 accelerators <span>→</span></a>
+      </article>
+      <article class="pillar reveal">
+        <span class="step">03 · Manage</span>
+        <h3>GCC Cockpit</h3>
+        <p>Connect strategy, people, cost, risk, performance and program governance to the enterprise value your GCC is there to deliver.</p>
+        <a class="link-arrow" href="#cockpit">See the leadership cockpit <span>→</span></a>
+      </article>
+    </div>
+    <div class="photo-strip reveal">
+      <img src="assets/img/photos/people-meeting.jpg" alt="A leadership team reviewing plans together" loading="lazy">
+      <img src="assets/img/photos/glassboard.jpg" alt="Mapping out a decision on a glass board" loading="lazy">
+      <img src="assets/img/photos/people-laptops.jpg" alt="Colleagues working through analysis on laptops" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section paper teal" id="accelerators">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The accelerator suite</span>
+      <h2>Every critical GCC decision. One connected platform.</h2>
+      <p>Fifteen purpose-built solutions cover the GCC lifecycle, from market discovery to transformation execution. Select any accelerator to see what you bring, what you get and the decision it helps you make.</p>
+    </div>
+    <div class="toolbar">
+      <div class="filters" id="acc-filters" role="group" aria-label="Filter accelerators by category"></div>
+      <label class="search">
+        <span class="sr-only">Search accelerators</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.500-3.500"/></svg>
+        <input id="acc-search" type="search" placeholder="Search accelerators" autocomplete="off">
+      </label>
+    </div>
+    <div class="acc-grid" id="acc-cards" aria-live="polite"></div>
+    <p class="empty" id="acc-empty" hidden>No accelerators match that search. Try a different term or category.</p>
+    <noscript><p class="empty">The accelerator catalogue needs JavaScript to display. <a href="demo.html"><b>Request a demo</b></a> and we'll walk you through all fifteen.</p></noscript>
+  </div>
+</section>
+
+<dialog class="detail" id="acc-detail" aria-labelledby="detail-title">
+  <div class="detail-head">
+    <button class="detail-close" type="button" data-close aria-label="Close">✕</button>
+    <span class="g" id="detail-group"></span>
+    <h3 id="detail-title"></h3>
+    <p id="detail-desc"></p>
+  </div>
+  <div class="detail-body">
+    <dl>
+      <div><dt>What you bring</dt><dd id="detail-input"></dd></div>
+      <div><dt>What you get</dt><dd id="detail-output"></dd></div>
+      <div><dt>The decision it enables</dt><dd id="detail-decision"></dd></div>
+    </dl>
+    <div class="detail-actions">
+      <a class="btn btn-teal" id="detail-demo" href="demo.html">Request a demo of this accelerator <span class="arrow">→</span></a>
+      <button class="btn btn-outline" type="button" data-close>Back to all solutions</button>
+    </div>
+  </div>
+</dialog>
+
+<section class="section dark" id="cockpit" style="background:radial-gradient(800px 500px at 100% 0%,#12443f,transparent 62%),#081726">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow" style="color:var(--teal-bright)">Flagship · GCC Cockpit</span>
+      <h2>The intelligent workspace for GCC leadership.</h2>
+      <p>Advice at a point in time goes stale. The Cockpit gives you a continuous view of your GCC and brings forward the decisions and interventions that need leadership attention now.</p>
+    </div>
+    <div class="cockpit reveal">
+      <div class="cockpit-tabs" id="cockpit-tabs" role="tablist" aria-label="Cockpit views"></div>
+      <div class="cockpit-body" id="cockpit-body" role="tabpanel"></div>
+    </div>
+    <p class="disclaimer">The figures and insights above are illustrative sample data that show the intended experience. They are not live customer data.</p>
+    <div class="hero-cta" style="justify-content:center;margin-top:32px">
+      <a class="btn btn-primary" href="demo.html?interest=GCC%20Cockpit">See the Cockpit in a live demo <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section teal" id="engine">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">The intelligence engine</span>
+      <h2>Expertise, institutionalized and reusable.</h2>
+      <p>Every solution runs on a shared data and decision architecture, so an insight produced in one place carries through to the next. Nothing is re-keyed and nothing is lost between decisions.</p>
+    </div>
+    <div class="flow reveal">
+      <div><b>Location economics</b><span>inform the business case</span></div>
+      <div><b>The business case</b><span>drives the workforce model</span></div>
+      <div><b>The workforce model</b><span>shapes delivery plans</span></div>
+      <div><b>The Cockpit</b><span>tracks delivery and value</span></div>
+    </div>
+    <div class="grid-4">
+      <article class="card reveal">
+        <span class="num">01</span>
+        <h3 style="margin-top:16px">Market &amp; benchmarking intelligence</h3>
+        <p>The GCC ecosystem, talent, costs, industry trends and regulatory knowledge.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">02</span>
+        <h3 style="margin-top:16px">Codified advisory methodologies</h3>
+        <p>Decision frameworks, analytical models and scenarios drawn from advisory practice.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">03</span>
+        <h3 style="margin-top:16px">AI &amp; analytics engine</h3>
+        <p>Guided assessments, intelligence discovery and recommendations.</p>
+      </article>
+      <article class="card reveal">
+        <span class="num">04</span>
+        <h3 style="margin-top:16px">Persistent enterprise context</h3>
+        <p>Your strategy, workforce, performance, mandates and transformation priorities, remembered.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section paper teal" id="advisory">
+  <div class="wrap split">
+    <div class="copy reveal">
+      <span class="eyebrow">Expert advisory</span>
+      <h2>A platform first. People when it matters.</h2>
+      <p class="lead" style="margin-top:22px">Some decisions deserve a second opinion. Specialist advisors complement the platform for complex decisions, validation and execution support.</p>
+      <p>The ambition behind the suite is simple: to make GCC intelligence, advisory and management accessible to every enterprise, whatever its size or stage.</p>
+    </div>
+    <div class="reveal">
+      <img class="rounded-photo" src="assets/img/photos/boardroom.jpg" alt="Advisors and a client team in a working session" loading="lazy" style="min-height:0;height:300px;margin-bottom:32px">
+      <ul class="steps" style="margin-top:0">
+        <li><b>Complex decisions</b><span>Work through high-stakes choices with an advisor who has made them before.</span></li>
+        <li><b>Validation</b><span>Pressure-test the outputs of your accelerators before they go to the board.</span></li>
+        <li><b>Execution support</b><span>Bring in hands-on help when plans turn into programs.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="cta-band reveal" style="background:linear-gradient(100deg,rgba(8,23,38,.96) 30%,rgba(12,58,59,.6)),url(assets/img/photos/corridor.jpg) center 30%/cover;padding:80px 56px">
+      <div>
+        <h2>Make better decisions. Execute with confidence.</h2>
+        <p>See the accelerators and the Cockpit in action with a walkthrough tailored to where your GCC is today.</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="demo.html">Request a demo <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="login.html">Client sign-in</a>
+      </div>
+    </div>
+  </div>
+</section>
